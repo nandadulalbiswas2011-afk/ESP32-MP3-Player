@@ -70,7 +70,3 @@ void setup() {
 void loop() {
     audio.loop();
 }
-
-
-
-Thank You.
