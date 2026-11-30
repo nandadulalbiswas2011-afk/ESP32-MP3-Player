@@ -1,5 +1,5 @@
 # ESP32-MP3-Player
-This is a MP3 Player made with ESP32.This has a 3.5mm jack and a decent sound quality.
+This is a MP3 Player made with ESP32.This has a 3.5mm jack and a decent sound quality.I think you should like this.
 # ESP32 MP3 Player
 
 ## Hardware Requirements
